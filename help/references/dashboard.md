@@ -83,7 +83,7 @@ SQL puede consultar cuatro familias de datos. La lista completa está en el [dic
 
 ### Dónde usar SQL
 
-| Donde | Cómo abrirlo. | ¿Para qué sirve? |
+| Dónde | Cómo abrirlo. | ¿Para qué sirve? |
 | ----------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Explorar** | → de navegación izquierda **Explorar** | Análisis ad hoc. Use el **Generador de imágenes** o la ficha **SQL**, **Validar**, luego **Ejecutar** (⌘/Ctrl + Entrar). Incluye consultas **History** y **Saved** y un panel de **guía de consulta**. |
 | **Paneles** | El → de navegación izquierdo **Paneles** → abrir o crear un panel → **Agregar widget** | Gráficos, KPI y tablas persistentes, combinados en paneles. |
@@ -371,7 +371,7 @@ Los gráficos funcionan bien por sí solos, pero los paneles los unen. Un tabler
 
 #### Paso 1: Antes de comenzar
 
-- **Seleccione un solo cliente** en el conmutador de inquilinos. **Crear tablero** está deshabilitado mientras que **Todas las cuentas** está seleccionado. SQL no se puede ejecutar con el inquilino de demostración.
+- **Select es un cliente único** en el cambiador de inquilinos. **Crear tablero** está deshabilitado mientras que **Todas las cuentas** está seleccionado. SQL no se puede ejecutar con el inquilino de demostración.
 - **Roles.** Cualquier persona con acceso al tablero puede añadir, editar y guardar widgets. Crear o editar **variables** e inspeccionar la consulta de un widget está limitado a **administradores de organización** y **superadministradores**.
 
 #### Paso 2: Crear el tablero
@@ -1205,7 +1205,7 @@ Bienvenido a SQL. En este tutorial escribirá sus primeras consultas, controlar�
 ### Antes de empezar
 
 - Necesita acceso a Observability Insights y, al menos, un inquilino de cliente que envíe seguimientos o métricas.
-- Seleccione ese **cliente** en el conmutador de inquilinos. SQL no se ejecuta mientras se seleccionan **Todas las cuentas**.
+- Select que **cliente** en el conmutador de inquilinos. SQL no se ejecuta mientras se seleccionan **Todas las cuentas**.
 - Abra **Explorar** y cambie a la ficha **SQL**. Use **Ejecutar** (⌘/Ctrl + Entrar) después de cada consulta.
 
 ### 6.1 Eventos de consulta con `SELECT`, `FROM` y `LIMIT`
@@ -1660,7 +1660,7 @@ Las variables permiten que un tablero sirva para muchos servicios, niveles o umb
 | Varios valores `checkout`, `cart` | `'checkout', 'cart'` |
 | Número `500` | `500` |
 | Valor que contiene `'` | Se escapó como `''` |
-| Nada seleccionado | El widget espera y muestra _Seleccione un valor para{{svc}}_ |
+| Nada seleccionado | El widget espera y muestra _Select como valor para{{svc}}_ |
 
 ```text
 WHERE service = {{svc}}            single select
@@ -3422,7 +3422,7 @@ Los gráficos `CpuUtilization` y `MemoryUtilization` (`average(value)`) y `JvmCp
 
 Los mensajes de error aparecen en el editor cuando **Valida** o **Ejecuta** una consulta y en el widget mismo en un panel. Busque el mensaje en la primera columna.
 
-| Mensaje/síntoma | Causa | Fix |
+| Mensaje/síntoma | Causa | Corregir |
 | ---------------------------------------------------------------------------- | ------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
 | `Unknown entity 'X'` | Nombre de error tipográfico o que no es de catálogo | Compruebe [Diccionario de datos](#5-data-dictionary) / el panel de guía de consultas. |
 | `Attribute 'x' is not available on Entity` | El atributo no está en esa entidad (por ejemplo `duration` en `CpuUtilization`) | Atributos de seguimiento frente a atributos de métricas: consulte [Diccionario de datos](#5-data-dictionary). |
@@ -3446,7 +3446,7 @@ Los mensajes de error aparecen en el editor cuando **Valida** o **Ejecuta** una 
 | `Query 'x' must select exactly one metric…` | La subconsulta tiene dos acumulados | Un acumulado por subconsulta. |
 | `Unknown query name 'x' - must be one of: …` | La fórmula hace referencia a un nombre que falta | Igualar nombres exactamente (distingue mayúsculas de minúsculas). |
 | **Error al guardar** | Una consulta de widget no es válida del lado del servidor (a menudo `{{var}}`) | Abra cada widget editado recientemente y **ejecútelo**; corrija o elimine el no válido. |
-| _Seleccionar un valor para{{x}}_ | La variable no tiene selección | Elija un valor en la barra de variables. |
+| _Select representa un valor para{{x}}_ | La variable no tiene selección | Elija un valor en la barra de variables. |
 | _No hay actividad en los últimos..._ | No hay filas en la ventana | Ampliar la ventana; compruebe los filtros con una consulta de detección ([Detección de datos](#101-data-discovery)). |
 | Líneas divididas en puntos | Cubo menor que la cadencia de datos | Use `TIMESERIES AUTO` (≥ 2 min) o un gráfico de barras. |
 | La faceta muestra un grupo de cadenas vacías | Falta atributo en algunas filas | Agregar `WHERE attr != ''`. |

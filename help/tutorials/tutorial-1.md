@@ -14,7 +14,7 @@ Bienvenido a SQL. En este tutorial escribirá sus primeras consultas, controlar�
 ### Antes de empezar
 
 - Necesita acceso a Observability Insights y, al menos, un inquilino de cliente que envíe seguimientos o métricas.
-- Seleccione ese **cliente** en el conmutador de inquilinos. SQL no se ejecuta mientras se seleccionan **Todas las cuentas**.
+- Select que **cliente** en el conmutador de inquilinos. SQL no se ejecuta mientras se seleccionan **Todas las cuentas**.
 - Abra **Explorar** y cambie a la ficha **SQL**. Use **Ejecutar** (⌘/Ctrl + Entrar) después de cada consulta.
 
 ### Eventos de consulta con `SELECT`, `FROM` y `LIMIT`
