@@ -28,19 +28,19 @@ ht-degree: 4%
 | **Introducción** | [1. Introducción a SQL](#1-get-started-with-SQL-the-language-of-your-telemetry) | Qué es SQL, qué puede consultar, dónde utilizarlo, las reglas básicas |
 |                 | [2. Cómo consultar con SQL](#2-how-to-query-with-SQL-the-mechanics-of-querying) | Cómo explorar datos, cómo se ejecuta una consulta, ejemplos prácticos |
 |                 | [3. Gráficos y tableros](#3-charts-and-dashboards-visualizing-your-data) | Cómo convertir consultas en gráficos y crear paneles paso a paso |
-| **Referencia** | [4. Referencia SQL &#x200B;](#4-SQL-reference) | Cada cláusula, función y operador, con ejemplos |
-|                 | [5. Diccionario de datos &#x200B;](#5-data-dictionary) | Cada entidad y atributo que puede consultar |
+| **Referencia** | [4. Referencia SQL ](#4-SQL-reference) | Cada cláusula, función y operador, con ejemplos |
+|                 | [5. Diccionario de datos ](#5-data-dictionary) | Cada entidad y atributo que puede consultar |
 | **Tutoriales** | [6. Tutorial 1: Sus primeras consultas](#6-tutorial-1-your-first-queries) | `SELECT`, `FROM`, `LIMIT`, agregados, tiempo, `TIMESERIES`, `WHERE`, `FACET` |
 |                 | [7. Tutorial 2: Controlar los datos](#7-tutorial-2-control-your-data) | Valores únicos, más reciente/más antiguo, porcentajes, percentiles, etiquetas, caracteres comodín, orden |
 |                 | [8. Tutorial 3: Avance en el tablero](#8-tutorial-3-advance-your-dashboarding) | Agregados condicionales, Apdex, tasas, histogramas, fórmulas, variables, secciones |
-|                 | [9. Tutorial 4: Funciones avanzadas &#x200B;](#9-tutorial-4-advanced-functions) | `stddev`, `derivative`, clasificado `latest`, porcentaje del total, composición de intervalo, detección de métrica |
+|                 | [9. Tutorial 4: Funciones avanzadas ](#9-tutorial-4-advanced-functions) | `stddev`, `derivative`, clasificado `latest`, porcentaje del total, composición de intervalo, detección de métrica |
 | **Ejemplos** | [10. Consultar libro de cocina](#10-query-cookbook) | Más de 100 consultas listas para usar por tema (incluido AEM) |
 |                 | [11. Modelos de panel](#11-dashboard-blueprints) | Diez paneles completos y complejos con la consulta de cada widget |
 | **Operar** | [12. Rendimiento](#12-performance) | Resúmenes, presupuestos de consultas y cómo mantener los paneles de forma rápida |
 |                 | [13. Solucionando problemas](#13-troubleshooting) | Cada mensaje de error, qué significa y cómo corregirlo |
 |                 | [14. Apéndice](#14-appendix) | Límites, exportar formato de archivo, hoja de trucos de una página |
 
-&#x200B;# Introducción
+# Introducción
 
 ## &#x200B;1. Introducción a SQL: el idioma de la telemetría
 
@@ -83,7 +83,7 @@ SQL puede consultar cuatro familias de datos. La lista completa está en el [dic
 
 ### Dónde usar SQL
 
-| Donde | Cómo abrirlo. | ¿Para qué sirve? |
+| Dónde | Cómo abrirlo. | ¿Para qué sirve? |
 | ----------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Explorar** | → de navegación izquierda **Explorar** | Análisis ad hoc. Use el **Generador de imágenes** o la ficha **SQL**, **Validar**, luego **Ejecutar** (⌘/Ctrl + Entrar). Incluye consultas **History** y **Saved** y un panel de **guía de consulta**. |
 | **Paneles** | El → de navegación izquierdo **Paneles** → abrir o crear un panel → **Agregar widget** | Gráficos, KPI y tablas persistentes, combinados en paneles. |
@@ -371,7 +371,7 @@ Los gráficos funcionan bien por sí solos, pero los paneles los unen. Un tabler
 
 #### Paso 1: Antes de comenzar
 
-- **Seleccione un solo cliente** en el conmutador de inquilinos. **Crear tablero** está deshabilitado mientras que **Todas las cuentas** está seleccionado. SQL no se puede ejecutar con el inquilino de demostración.
+- **Select es un cliente único** en el cambiador de inquilinos. **Crear tablero** está deshabilitado mientras que **Todas las cuentas** está seleccionado. SQL no se puede ejecutar con el inquilino de demostración.
 - **Roles.** Cualquier persona con acceso al tablero puede añadir, editar y guardar widgets. Crear o editar **variables** e inspeccionar la consulta de un widget está limitado a **administradores de organización** y **superadministradores**.
 
 #### Paso 2: Crear el tablero
@@ -505,7 +505,7 @@ Una fórmula combina aritméticamente de 2 a 6 consultas SQL con nombre, por eje
 
 [↑ Volver al inicio](#top)
 
-&#x200B;# Referencia
+# Referencia
 
 ## &#x200B;4. Referencia SQL
 
@@ -1194,7 +1194,7 @@ Cada entidad depurada ajusta una métrica de OpenTelemetry con el filtro correct
 
 [↑ Volver al inicio](#top)
 
-&#x200B;# Tutoriales
+# Tutoriales
 
 ## &#x200B;6. Tutorial 1: Sus primeras consultas
 
@@ -1205,7 +1205,7 @@ Bienvenido a SQL. En este tutorial escribirá sus primeras consultas, controlar�
 ### Antes de empezar
 
 - Necesita acceso a Observability Insights y, al menos, un inquilino de cliente que envíe seguimientos o métricas.
-- Seleccione ese **cliente** en el conmutador de inquilinos. SQL no se ejecuta mientras se seleccionan **Todas las cuentas**.
+- Select que **cliente** en el conmutador de inquilinos. SQL no se ejecuta mientras se seleccionan **Todas las cuentas**.
 - Abra **Explorar** y cambie a la ficha **SQL**. Use **Ejecutar** (⌘/Ctrl + Entrar) después de cada consulta.
 
 ### 6.1 Eventos de consulta con `SELECT`, `FROM` y `LIMIT`
@@ -1660,7 +1660,7 @@ Las variables permiten que un tablero sirva para muchos servicios, niveles o umb
 | Varios valores `checkout`, `cart` | `'checkout', 'cart'` |
 | Número `500` | `500` |
 | Valor que contiene `'` | Se escapó como `''` |
-| Nada seleccionado | El widget espera y muestra _Seleccione un valor para{{svc}}_ |
+| Nada seleccionado | El widget espera y muestra _Select como valor para{{svc}}_ |
 
 ```text
 WHERE service = {{svc}}            single select
@@ -1828,7 +1828,7 @@ SELECT percentile(duration, 95) AS p95 FROM Transaction FACET host ORDER BY p95 
 
 [↑ Volver al inicio](#top)
 
-&#x200B;# Ejemplos
+# Ejemplos
 
 ## &#x200B;10. Consultar libro de cocina
 
@@ -3385,7 +3385,7 @@ SELECT count(*) AS calls, percentile(duration, 95) AS p95, count(*) FILTER (WHER
 
 [↑ Volver al inicio](#top)
 
-&#x200B;# Operar
+# Operar
 
 ## &#x200B;12. Rendimiento
 
@@ -3422,7 +3422,7 @@ Los gráficos `CpuUtilization` y `MemoryUtilization` (`average(value)`) y `JvmCp
 
 Los mensajes de error aparecen en el editor cuando **Valida** o **Ejecuta** una consulta y en el widget mismo en un panel. Busque el mensaje en la primera columna.
 
-| Mensaje/síntoma | Causa | Fix |
+| Mensaje/síntoma | Causa | Corregir |
 | ---------------------------------------------------------------------------- | ------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
 | `Unknown entity 'X'` | Nombre de error tipográfico o que no es de catálogo | Compruebe [Diccionario de datos](#5-data-dictionary) / el panel de guía de consultas. |
 | `Attribute 'x' is not available on Entity` | El atributo no está en esa entidad (por ejemplo `duration` en `CpuUtilization`) | Atributos de seguimiento frente a atributos de métricas: consulte [Diccionario de datos](#5-data-dictionary). |
@@ -3446,7 +3446,7 @@ Los mensajes de error aparecen en el editor cuando **Valida** o **Ejecuta** una 
 | `Query 'x' must select exactly one metric…` | La subconsulta tiene dos acumulados | Un acumulado por subconsulta. |
 | `Unknown query name 'x' - must be one of: …` | La fórmula hace referencia a un nombre que falta | Igualar nombres exactamente (distingue mayúsculas de minúsculas). |
 | **Error al guardar** | Una consulta de widget no es válida del lado del servidor (a menudo `{{var}}`) | Abra cada widget editado recientemente y **ejecútelo**; corrija o elimine el no válido. |
-| _Seleccionar un valor para{{x}}_ | La variable no tiene selección | Elija un valor en la barra de variables. |
+| _Select representa un valor para{{x}}_ | La variable no tiene selección | Elija un valor en la barra de variables. |
 | _No hay actividad en los últimos..._ | No hay filas en la ventana | Ampliar la ventana; compruebe los filtros con una consulta de detección ([Detección de datos](#101-data-discovery)). |
 | Líneas divididas en puntos | Cubo menor que la cadencia de datos | Use `TIMESERIES AUTO` (≥ 2 min) o un gráfico de barras. |
 | La faceta muestra un grupo de cadenas vacías | Falta atributo en algunas filas | Agregar `WHERE attr != ''`. |

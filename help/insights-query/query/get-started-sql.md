@@ -63,7 +63,7 @@ SQL puede consultar cuatro familias de datos. La lista completa está en el [dic
 
 ### Dónde usar SQL
 
-| Donde | Cómo abrirlo. | ¿Para qué sirve? |
+| Dónde | Cómo abrirlo. | ¿Para qué sirve? |
 | ----------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Explorar** | → de navegación izquierda **Explorar** | Análisis ad hoc. Use el **Generador de imágenes** o la ficha **SQL**, **Validar**, luego **Ejecutar** (⌘/Ctrl + Entrar). Incluye consultas **History** y **Saved** y un panel de **guía de consulta**. |
 | **Paneles** | El → de navegación izquierdo **Paneles** → abrir o crear un panel → **Agregar widget** | Gráficos, KPI y tablas persistentes, combinados en paneles. |
