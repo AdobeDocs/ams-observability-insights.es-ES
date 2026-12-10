@@ -12,7 +12,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e0cc17c9d725cad021ba99da4332bca176eae6db
+source-git-commit: cad98d9f9730d57443e35b7fe1ef10cea58aabe8
 workflow-type: tm+mt
 source-wordcount: '741'
 ht-degree: 0%
@@ -26,7 +26,7 @@ Si usted es responsable de la confiabilidad del servicio, la respuesta a inciden
 
 ## Informe técnico de Observability Insights
 
-[Descargue el documento técnico Observability Insights](v2-assets/Observability_Insights_Overview.pdf)
+[Descargue el documento técnico Observability Insights](v2-assets/Observability_Insights_Overview1.pdf)
 
 ## ¿Por qué los equipos utilizan Observability Insights? {#why-teams-use-observability-insights}
 
